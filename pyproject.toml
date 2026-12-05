@@ -1,0 +1,20 @@
+[project]
+name = "bikeweather"
+version = "0.1.0"
+requires-python = ">=3.13"
+dependencies = [
+    "dagster>=1.13.32",
+    "dagster-dbt>=0.29.32",
+    "dagster-webserver>=1.13.32",
+    "dbt-postgres>=1.7.9",
+    "dlt[postgres]>=1.33.0",
+    "psycopg[binary]>=3.3.9",
+    "python-dotenv>=1.2.4",
+    "requests>=2.34.2",
+]
+
+[dependency-groups]
+dev = [
+    "pytest>=9.2.0",
+    "sqlfluff>=4.6.0",
+]
